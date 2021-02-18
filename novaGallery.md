@@ -1,1 +1,1 @@
-Welcome to the novagallery wiki!
+Welcome to the novaGallery wiki!
